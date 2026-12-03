@@ -12,5 +12,5 @@ jobs:
           cache: pip
       - name: install dependencies
         run: pip install -r requirements.txt
-      - name: test
+      - name: Run tests
         run: python3 -m pytest
